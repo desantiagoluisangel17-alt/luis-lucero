@@ -1,0 +1,39 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+background-color: #f6fcfb;
+}
+header {
+background-color: #006838;
+color: white;
+padding: 20px;
+text-align: center;
+}
+h1 {
+margin: 0;
+}
+main {
+padding: 20px;
+}
+
+h2 {
+color: #006838;
+}
+.carrera {
+margin-bottom: 15px;
+padding: 10px;
+border: 1px solid #00a99d;
+border-radius: 5px;
+}
+.carrera h3 {
+margin: 0 0 5px 0;
+color: #00a99d;
+}
+footer {
+text-align: center;
+background-color: #006838;
+color: white;
+padding: 10px;
+margin-top: 20px;
+}
